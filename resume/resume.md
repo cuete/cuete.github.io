@@ -18,48 +18,49 @@
 
 ## Professional Summary
 
-Senior Engineer with 10+ years of experience in AI and ML systems and 18+ years across data and software engineering. Designs and deploys production-ready AI pipelines, data platforms, and decision-support tools, embedding with domain experts to translate ambiguous business and research requirements into scalable, secure, and measurable outcomes across the full lifecycle: from proof-of-concept to high-scale production, from infrastructure to visualization, from requirements to maintenance. Owns technical architecture and mentors engineering teams through ambiguous, fast-moving problem spaces. Experience spans global health research, healthcare, customer support, and enterprise software.
+Senior AI and Data Solutions Engineer with 10+ years in AI and ML systems and 18+ years across data and software engineering. Currently an independent consultant who designs and delivers production AI systems end to end, from requirements and architecture through release and client support: agentic workflows, RAG, MCP integrations, and decision-support and CRM tools for regulated and fast-moving domains. Embeds with domain experts to turn ambiguous business and research requirements into secure, measurable outcomes, owns technical architecture, and mentors engineering teams. Experience spans financial services, global health research, healthcare, sales and business development, customer support, and enterprise software.
 
 ## Technical Skills
 
-**AI & ML:** LLMs, AI agents and multi-agent systems (supervisor orchestration), agentic BI, RAG, NLP, MLOps; OpenAI and Anthropic Claude SDKs, Azure AI Foundry, LangChain, LangGraph, Databricks; hybrid search (vector + BM25/RRF), embeddings, knowledge graphs, document ingestion and OCR; model selection, evaluation, A/B testing, and LLM-based quality scoring; prompt, context, and token optimization (FinOps for AI); Responsible AI and guardrails; AI-assisted development (Claude Code, GitHub Copilot, Codex).
+**AI & ML:** LLMs, AI agents and multi-agent systems (supervisor orchestration), agentic BI, RAG, NLP, MLOps; OpenAI and Anthropic Claude SDKs, Claude Platform, Model Context Protocol (MCP) servers, Perplexity API, Azure AI Foundry, LangChain, LangGraph, Databricks; hybrid search (vector + BM25/RRF), embeddings, knowledge graphs, document ingestion and OCR; model selection, evaluation, A/B testing, and LLM-based quality scoring; prompt, context, and token optimization (FinOps for AI); Responsible AI and guardrails; AI-assisted development (Claude Code, GitHub Copilot, Codex).
 
-**Data & Cloud:** Azure (Data Factory, Synapse, Analysis Services, Data Lake, Event Hub, Service Bus, Event Grid, Cosmos DB, AI Search, Container Apps, Blob Storage), Microsoft Fabric; PostgreSQL, SQLite, Redis, pgvector, sqlite-vec; ETL/ELT, data modeling.
+**Data & Cloud:** Azure (Key Vault, Private Link, Data Factory, Synapse, Analysis Services, Data Lake, Event Hub, Service Bus, Event Grid, Cosmos DB, AI Search, Container Apps, Blob Storage), Microsoft Fabric, Power Platform (Power Automate, Dataverse, AI Builder); CRM integration (HubSpot API); PostgreSQL, SQLite, Redis, pgvector, sqlite-vec; ETL/ELT, data modeling.
 
 **Languages & Frameworks:** Python, C#, TypeScript, JavaScript, React, R, SQL, PowerShell; .NET, Node.js, FastAPI, GeoPandas (geospatial and geolocation data analysis, mapping).
 
 **Infrastructure & DevOps:** Docker, Kubernetes; Azure DevOps, GitHub Actions, Drone; Terraform, Bicep, ARM; REST APIs, async/parallel pipelines, caching for AI services.
 
-**Architecture & Security:** Solutions architecture, design patterns, algorithmic complexity and performance optimization at scale; threat modeling, SDL, Zero Trust, firewalls, subnetting, OAuth 2.0, SAML, SSO; GDPR, CCPA, HIPAA.
+**Architecture & Security:** Solutions architecture, design patterns, algorithmic complexity and performance optimization at scale; threat modeling, SDL, Zero Trust, firewalls, subnetting, OAuth 2.0, SAML, SSO, multi-tenant isolation and role-based access; GDPR, CCPA, HIPAA, PIPEDA.
 
 ## Soft Skills
 
 **Leadership:** Technical strategy ownership in ambiguous problem spaces; cross-functional alignment from engineering to executive stakeholders; mentorship and technical leveling of engineering teams; recovering at-risk cross-functional projects by resolving disconnects between technical teams and domain experts.
 
-**Communication:** Translating technical tradeoffs into clear recommendations for non-technical decision-makers; trusted advisor role in AI adoption for regulated domains; rapidly acquiring domain knowledge (customer support, epidemiology, global health) and translating it into production requirements.
+**Communication:** Translating technical tradeoffs into clear recommendations for non-technical decision-makers; trusted advisor role in AI adoption for regulated domains; independently engaging clients and delivering projects end to end, from discovery, requirements, and estimates through build, release, and ongoing support, with minimal oversight; rapidly acquiring domain knowledge (customer support, epidemiology, global health, biotech, CRM) and translating it into production requirements.
 
 **Professional:** Security-first mindset; responsible AI and data privacy focus; bias toward measurable outcomes over process.
 
-## Personal Projects
-
-### Legal Document Intelligence System
-*2025 - Current*
-
-- Built a production RAG system over ~5,100 case documents and ~1,450 statutes and court rules (~83,000 chunks); multi-format extraction with OCR, hybrid lexical (FTS5/BM25) and semantic (sqlite-vec) search, and minimum-score thresholds that keep agent answers grounded in retrieved sources; chunk-level retrieval scored 13% higher precision than single-doc embeddings at sub-200ms latency.
-- Designed a multi-agent assistant with supervisor orchestration that routes work to specialized agents (code, legal, research) by task type and cost.
-- Built custom MCP servers giving the agents access to document sources (chat, email, and file storage) to provide them with one safe, shared access point.
-
-### Semantic Analysis Platform
-*2026 - Current*
-
-- Built a full-stack document intelligence platform (FastAPI + React) for multi-source ingestion, semantic chunking, and concept-graph extraction/merging; includes a fact-check feature that verifies claims via Perplexity, evaluates AI-generated suspicion score, and feeds results into a document quality score. Displays semantic representations of the document with three synchronized views (concept map, chat, document).
-
-### Shared Agent Context Store
-*2026 - Current*
-
-- Building a single context store that AI agents across different clients and devices read and write through one remote MCP server, replacing separate per-tool memory files; deployed on Azure Container Apps with SQLite storage, lexical, fuzzy, and semantic search, token authentication, and encryption for sensitive data.
-
 ## Professional Experience
+
+### AI Solutions Engineer (Contract) - HMBC Consulting
+*2026 - Current*  
+*Remote*
+
+- Led the full lifecycle, from discovery and requirements to design, build, release, and client support, of a multi-source CRM management, lead generation, business development, and KPI tracking system for a biotech business development firm selling into academic, biotech, pharma, and contract research markets.
+- Automated lead generation and qualification with AI, replacing manual triage with a prioritized, trustworthy pipeline of leads and keeping a human in control of every change.
+- Gave sales owners ranked daily outreach and live KPI visibility, connecting lead quality to revenue activity.
+- Built on TypeScript and Node.js with the HubSpot API, Model Context Protocol (MCP) services, and Claude and Perplexity, delivered as isolated per-client versions.
+- Built security, privacy, observability, and governance into the product from day one: client data isolation, role-based access, consent-based data sharing, operational monitoring, and human-reviewed scoring.
+- Managed scope, estimates, and phased delivery with the client's product owner, shipping nine releases in the first four weeks with 600+ automated tests.
+
+### Senior AI Solutions Consultant - Dura Digital
+*2025 - Current*  
+*Seattle, WA*
+
+- Provide architecture and delivery leadership for financial institutions adopting AI and automation, serving as trusted technical advisor to client leadership and delivery teams.
+- Unblocked a stalled automation program by defining the secure platform and delivery approach and guiding it through security and architecture review.
+- Designed AI-assisted document and payment workflows that trace every result to its source and route unclear cases to a person, so teams could trust and adopt them.
+- Delivered secure, compliant solutions under Canadian financial regulation, turning ambiguous requirements into roadmaps with measurable milestones.
 
 ### Senior Software Engineer (Data and Statistical Modeling) - Gates Foundation
 *2025 - 2026*  
@@ -70,14 +71,6 @@ Senior Engineer with 10+ years of experience in AI and ML systems and 18+ years 
 - Applied production AI practices across the full pipeline: data quality controls, privacy-by-design, prompt engineering, evaluation pipelines, and DevSecOps for global health research environments.
 - Led cross-functional technical planning across research, engineering, and operations; translated epidemiology requirements into production AI systems adopted by partner institutions.
 - Took over a stalled Nigeria health facility budget analysis pipeline mid-project, embedding with public health researchers to reconcile a disconnect between the pipeline's technical capabilities and the analysis methodology; designed a retrofit plan aligned to the available data and brought the project back on schedule.
-
-### Senior AI Solutions Consultant - Dura Digital
-*2025 - Current*  
-*Seattle, WA*
-
-- Provided architectural direction and implementation strategy for healthcare and financial organizations adopting ML/AI tooling and infrastructure; serving as trusted technical advisor during early AI adoption phases.
-- Identified key constraints and designed implementation roadmaps to bridge gaps between existing infrastructure and planned AI-focused architectures, enabling clients to move from strategy to production with clear milestones.
-- Delivered secure, scalable, and compliant AI solutions for workflow automation, translating ambiguous business requirements into actionable technical plans with measurable outcomes.
 
 ### Software Engineer II - Microsoft (Customer Experience)
 *2019 - 2025*  
@@ -105,6 +98,23 @@ Senior Engineer with 10+ years of experience in AI and ML systems and 18+ years 
 *Kirkland, WA*
 
 Designed and executed automated test suites for web, mobile, and desktop products at Fortune 100 technology clients. Built unit and integration test frameworks, wrote test plans, and led offshore and on-site QA teams.
+
+## Personal Projects
+
+### Legal Document Intelligence System
+*2025 - Current*
+
+Built a production RAG system over ~5,100 case documents and ~1,450 statutes and court rules (~83,000 chunks), with multi-format extraction and OCR, hybrid lexical (FTS5/BM25) and semantic (sqlite-vec) search, and minimum-score thresholds that keep answers grounded in sources; chunk-level retrieval scored 13% higher precision than single-document embeddings at sub-200ms latency. Designed a multi-agent assistant with supervisor orchestration that routes work to specialized agents by task type and cost, and built custom MCP servers that give the agents one safe, shared access point to chat, email, and file sources.
+
+### Semantic Analysis Platform
+*2026 - Current*
+
+Built a full-stack document intelligence platform (FastAPI and React) for multi-source ingestion, semantic chunking, and concept-graph extraction and merging. A fact-check feature verifies claims through Perplexity, produces an AI-generated suspicion score, and feeds a document quality score. The interface shows each document in three synchronized views: concept map, chat, and the document itself.
+
+### Shared Agent Context Store
+*2026 - Current*
+
+Building a single context store that AI agents across different clients and devices read and write through one remote MCP server, replacing separate per-tool memory files. Deployed on Azure Container Apps with SQLite storage, lexical, fuzzy, and semantic search, token authentication, and encryption for sensitive data.
 
 ## Education
 
