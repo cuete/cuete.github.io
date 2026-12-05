@@ -53,7 +53,7 @@ Senior AI and Data Solutions Engineer with 10+ years in AI and ML systems and 18
 - Built security, privacy, observability, and governance into the product from day one: client data isolation, role-based access, consent-based data sharing, operational monitoring, and human-reviewed scoring.
 - Managed scope, estimates, and phased delivery with the client's product owner, shipping nine releases in the first four weeks with 600+ automated tests.
 
-### Senior AI Solutions Consultant - Dura Digital
+### Senior AI Solutions Consultant (Contract) - Dura Digital
 *2025 - Current*  
 *Seattle, WA*
 
