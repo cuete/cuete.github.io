@@ -84,13 +84,13 @@ Senior AI and Data Solutions Engineer with 10+ years in AI and ML systems and 18
 *2017 - 2019*  
 *Redmond, WA*
 
-- Built secure, high-throughput NLP ML cloud applications at Microsoft's Core Platform Engineering Group: APIs and microservices, vulnerability mitigation, data privacy compliance, DevOps, and security hardening.
+Built secure, high-throughput NLP ML cloud applications at Microsoft's Core Platform Engineering Group: APIs and microservices, vulnerability mitigation, data privacy compliance, DevOps, and security hardening.
 
 ### Software Engineer - Getty Images
 *2012 - 2017*  
 *Seattle, WA*
 
-- Developed and tested web services and databases for financial data processing and royalty calculations: .NET, relational databases, message brokers, monitoring platforms, CI/CD, and on-call engineering support.
+Developed and tested web services and databases for financial data processing and royalty calculations: .NET, relational databases, message brokers, monitoring platforms, CI/CD, and on-call engineering support.
 
 ### Software Engineer in Test - iSoftStone Inc.
 *2007 - 2012*  
@@ -103,12 +103,12 @@ Designed and executed automated test suites for web, mobile, and desktop product
 ### Legal Document Intelligence System
 *2025 - Current*
 
-Built a production RAG system over ~5,100 case documents and ~1,450 statutes and court rules (~83,000 chunks), with multi-format extraction and OCR, hybrid lexical (FTS5/BM25) and semantic (sqlite-vec) search, and minimum-score thresholds that keep answers grounded in sources; chunk-level retrieval scored 13% higher precision than single-document embeddings at sub-200ms latency. Designed a multi-agent assistant with supervisor orchestration that routes work to specialized agents by task type and cost, and built custom MCP servers that give the agents one safe, shared access point to chat, email, and file sources.
+Built a production RAG system over ~83,000 chunks of case documents and law, with OCR, hybrid lexical and semantic search, and grounding thresholds; chunk-level retrieval scored 13% higher precision at sub-200ms. Added a supervisor-orchestrated multi-agent assistant and custom MCP servers for chat, email, and files.
 
 ### Semantic Analysis Platform
 *2026 - Current*
 
-Built a full-stack document intelligence platform (FastAPI and React) for multi-source ingestion, semantic chunking, and concept-graph extraction and merging. A fact-check feature verifies claims through Perplexity, produces an AI-generated suspicion score, and feeds a document quality score. The interface shows each document in three synchronized views: concept map, chat, and the document itself.
+Built a full-stack document intelligence platform (FastAPI, React) with semantic chunking, concept-graph extraction, and Perplexity-backed fact-checking, showing each document as a synchronized concept map, chat, and source view.
 
 ### Shared Agent Context Store
 *2026 - Current*
