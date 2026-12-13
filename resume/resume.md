@@ -18,7 +18,7 @@
 
 ## Professional Summary
 
-Senior AI and Data Solutions Engineer with 10+ years in AI and ML systems and 18+ years across data and software engineering. Currently an independent consultant who designs and delivers production AI systems end to end, from requirements and architecture through release and client support: agentic workflows, RAG, MCP integrations, and decision-support and CRM tools for regulated and fast-moving domains. Embeds with domain experts to turn ambiguous business and research requirements into secure, measurable outcomes, owns technical architecture, and mentors engineering teams. Experience spans financial services, global health research, healthcare, sales and business development, customer support, and enterprise software.
+Senior AI and Data Solutions Engineer with 10+ years in AI and ML systems and 18+ years across data and software engineering. Currently an independent consultant who designs and delivers production AI systems end to end, from requirements and architecture through release and client support: agentic workflows, RAG, MCP integrations, and decision-support and CRM tools for regulated and fast-moving domains. Embeds with domain experts to turn ambiguous business and research requirements into secure, measurable outcomes, owns technical architecture, and mentors engineering teams. Experience spans financial services, global health research, healthcare, biotech, sales and business development, customer support, and enterprise software.
 
 ## Technical Skills
 
@@ -46,12 +46,11 @@ Senior AI and Data Solutions Engineer with 10+ years in AI and ML systems and 18
 *2026 - Current*  
 *Remote*
 
-- Led the full lifecycle, from discovery and requirements to design, build, release, and client support, of a multi-source CRM management, lead generation, business development, and KPI tracking system for a biotech business development firm selling into academic, biotech, pharma, and contract research markets.
-- Automated lead generation and qualification with AI, replacing manual triage with a prioritized, trustworthy pipeline of leads and keeping a human in control of every change.
-- Gave sales owners ranked daily outreach and live KPI visibility, connecting lead quality to revenue activity.
-- Built on TypeScript and Node.js with the HubSpot API, Model Context Protocol (MCP) services, and Claude and Perplexity, delivered as isolated per-client versions.
-- Built security, privacy, observability, and governance into the product from day one: client data isolation, role-based access, consent-based data sharing, operational monitoring, and human-reviewed scoring.
+- Led the full lifecycle, from discovery and requirements to release and client support, of an AI-powered business development platform for a life-sciences consulting firm.
+- Replaced manual lead triage with automated AI qualification, giving sales owners a ranked daily outreach list and live KPI visibility.
+- Designed for enterprise trust from day one: client data isolation, role-based access, operational monitoring, and human approval of AI decisions.
 - Managed scope, estimates, and phased delivery with the client's product owner, shipping nine releases in the first four weeks with 600+ automated tests.
+- Stack: TypeScript, Node.js, CRM integration, LLM agents (Claude), and Model Context Protocol (MCP).
 
 ### Senior AI Solutions Consultant (Contract) - Dura Digital
 *2025 - Current*  
