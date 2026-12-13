@@ -56,10 +56,10 @@ Senior AI and Data Solutions Engineer with 10+ years in AI and ML systems and 18
 *2025 - Current*  
 *Seattle, WA*
 
-- Provide architecture and delivery leadership for financial institutions adopting AI and automation, serving as trusted technical advisor to client leadership and delivery teams.
-- Unblocked a stalled automation program by defining the secure platform and delivery approach and guiding it through security and architecture review.
-- Designed AI-assisted document and payment workflows that trace every result to its source and route unclear cases to a person, so teams could trust and adopt them.
-- Delivered secure, compliant solutions under Canadian financial regulation, turning ambiguous requirements into roadmaps with measurable milestones.
+- Provide architecture and delivery leadership for financial institutions adopting AI and automation, serving as trusted technical advisor to client leadership, security, and platform teams.
+- Clear the security, governance, CI/CD, and infrastructure blockers that keep automation from reaching production: threat and risk assessment controls, architecture review, secrets and identity design, least-privilege access, and code scanning.
+- Define the delivery foundation: source control and pipelines in Azure DevOps with scan-only mirroring, a hardened golden VM image approved by client leadership, and compute, networking, and role-assignment requests across Dev, Test, and Prod.
+- Support the development of AI-assisted document and payment workflows that trace every result to its source and route unclear cases to a person, under Canadian financial regulation.
 
 ### Senior Software Engineer (Data and Statistical Modeling) - Gates Foundation
 *2025 - 2026*  
